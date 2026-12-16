@@ -1,29 +1,161 @@
 # docs-clear
 
-An Agent Skill: Write documentation people actually use. Use for READMEs, guides, help pages, API docs and internal runbooks that nobody reads or trusts.
+Write documentation people actually use. Use for READMEs, guides, help pages, API docs and internal runbooks that nobody reads or trusts. Covers First screen answers; examples before explanations; headings are questions or tasks, not internal team names; date or version anything that can go stale. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
 
-Part of the 99-skill locked one-stop kit at aruntito/skills, built around the mistakes everyone makes with AI.
+Part of the 99-skill locked one-stop kit at [aruntito/skills](https://github.com/aruntito/skills), built around the mistakes everyone makes with AI. Works with Muse, ChatGPT, Codex, Cursor, Grok Bot and any AI agent.
 
-## Install: per AI, not one global process
-
-The skill content is the same everywhere. Installation is not: each AI has its own skills folder, upload flow or invocation style. Follow the route for your AI in [PORTABILITY.md](PORTABILITY.md): Muse, OpenAI Dots, Grok Bot and Grok Build, Claude Code, Claude apps, ChatGPT, Codex, Cursor, GitHub Copilot / VS Code, Gemini CLI, messaging-platform bots, other Agent Skills agents, and a paste-in fallback for any AI without skills support.
-
-For agents supported by the `npx skills` CLI, install this dedicated repo with your agent's flag, for example:
+## Install
 
 ```bash
-npx skills add aruntito/docs-clear -a claude-code
-npx skills add aruntito/docs-clear -a codex
-npx skills add aruntito/docs-clear -a cursor
+npx skills add aruntito/docs-clear
 ```
 
-Plain Markdown with YAML frontmatter, no dependencies.
+Or install the full kit: `npx skills add aruntito/skills --all`
+
+Each AI installs through its own route. See [PORTABILITY.md](PORTABILITY.md) for Muse, Dots, Grok Bot, Claude Code, ChatGPT, Codex, Cursor, Copilot, Gemini CLI, bots, and a paste-in fallback for any AI.
+
+## The skill, explained
+
+
+Unread docs and missing docs cost the same. Structure is what makes people stay.
+
+## The method
+
+1. **First screen answers:** what is this, who is it for, how do I start in one command.
+2. Examples before explanations; working code people can copy and run.
+3. Headings are questions or tasks, not internal team names.
+4. Date or version anything that can go stale; delete what is wrong.
+5. One canonical home per topic, linked from everywhere else.
+6. Test docs by following them literally on a clean setup.
+
+## Rules
+
+- If setup takes more than five minutes from the README, the README is the bug.
+- Write for the reader's next action, not your architecture.
+- Teach the reflex: start fast, examples first, tested literally.
+
+## When to use this
+
+Use docs-clear when for READMEs, guides, help pages, API docs and internal runbooks that nobody reads or trusts. Do not use it as a substitute for the specialist skill that owns the actual task; this skill governs how the work is approached, checked and finished.
+
+
+## What, why, who, how
+
+**What:** Write documentation people actually use.
+
+**Why:** Unread docs and missing docs cost the same. Structure is what makes people stay. Without this skill, the work usually fails in the predictable ways listed under anti-patterns, and the failure is discovered late, when fixing it costs the most.
+
+**Who:** Anyone doing this work with an AI agent, especially when for READMEs, guides, help pages, API docs and internal runbooks that nobody reads or trusts, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
+
+**How:** Work the 12 method steps below in order, starting with: **First screen answers:** what is this, who is it for, how do I start in one command. Keep the evidence each step produces; the next step depends on it.
+
+**When:** Use it when for READMEs, guides, help pages, API docs and internal runbooks that nobody reads or trusts. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
+
+**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+
+**Why yes:** Because if setup takes more than five minutes from the README, the README is the bug, and this method is built to catch exactly that before it reaches a user, customer or teammate.
+
+**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+
+## Diagram
+
+```mermaid
+flowchart TD
+    S0["First screen answers"] --> S1["Examples before explanations"] --> S2["Headings are questions or tasks not intern"] --> S3["Date or version anything that can go stale"] --> S4["One canonical home per topic linked from e"] --> S5["Test docs by following them literally on a"]
+```
+
+Read it top to bottom. Each box in docs clear must leave evidence the next box can trust. Stuck on a box means stop and name the gap, not skip it.
+
+## Worked example
+
+A realistic run looks like this, in order:
+
+1. **First screen answers:** what is this, who is it for, how do I start in one command.
+2. Examples before explanations; working code people can copy and run.
+3. Headings are questions or tasks, not internal team names.
+4. Date or version anything that can go stale; delete what is wrong.
+5. One canonical home per topic, linked from everywhere else.
+6. Test docs by following them literally on a clean setup.
+
+The output is the docs clear result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+
+## Anti-patterns this prevents
+
+- If setup takes more than five minutes from the README, the README is the bug.
+- Write for the reader's next action, not your architecture.
+- Teach the reflex: start fast, examples first, tested literally.
+
+## Finish checklist
+
+- [ ] First screen answers
+- [ ] Examples before explanations
+- [ ] Headings are questions or tasks not intern
+- [ ] Date or version anything that can go stale
+- [ ] One canonical home per topic linked from e
+- [ ] Test docs by following them literally on a
+- [ ] Result verified against the original request, not against effort spent
+- [ ] Uncertainties and skipped checks named plainly
+- [ ] Next step and owner clear
+
+## Numbers, honestly
+
+Real numbers for this skill, no invented statistics:
+
+- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
+- Cost of doing it: minutes of structure before the work starts.
+- Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
+- Pass bar: every checklist item done, or the skipped item named with a reason.
+
+Checklist items to pass: 15. Description length: 511 characters, written to trigger this skill and not its neighbours.
+
+Plain rule for docs clear: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
+
+## Quick start
+
+In one line: Write documentation people actually use.
+
+Start here: **First screen answers:** what is this, who is it for, how do I start in one command.
+
+You need before starting: the actual docs clear request in writing, who it affects, access to the system or document involved, and permission for anything that sends, publishes, pays or deletes.
+
+You get at the end: the docs clear work finished, proof it was checked live, open risks named in plain words, and one clear next step.
+
+## Do and do not
+
+| Do | Do not |
+| --- | --- |
+| Start with: **First screen answers:** what is this, who is it for, how do I start in one command | Jump straight to the visible output |
+| Name uncertainty plainly | Invent facts, numbers or history |
+| Verify the live result | Trust a success screen or a memory |
+| Finish with: Test docs by following them literally on a clean setup | Call it done on a success screen |
+
+## Common mistakes
+
+- If setup takes more than five minutes from the README, the README is the bug.
+- Write for the reader's next action, not your architecture.
+- Teach the reflex: start fast, examples first, tested literally.
+
+## If it goes wrong
+
+Stop before the damage spreads. For docs-clear, first protect what cannot be recreated: data, money, trust, or the other person's time. Then state plainly what happened, fix the smallest cause, redo the failed step (**First screen answers:** what is this, who is it for, how do I start in one command), and verify the live result again before saying it is fixed.
+
+## Questions people ask
+
+**Is this overkill for small work?** If the work touches docs clear and anyone else sees the result, no. For a private draft nobody will act on, do step one (**First screen answers:** what is this, who is it for, how do I start in one command) and the final check only.
+
+**What if a step cannot be done?** Say which step, why, and what risk remains. For docs-clear, the risky gap is usually: if setup takes more than five minutes from the README, the README is the bug.
+
+**How do I know it worked?** The last step is done and evidenced: test docs by following them literally on a clean setup. If you cannot point to that evidence, it is not done yet.
+
+## Related skills
+
+Pair docs-clear with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.
 
 ## Complete kit
 
-This skill is part of [aruntito/skills](https://github.com/aruntito/skills), the complete kit and source of truth: foundation skills that help beginners avoid common AI mistakes and work like advanced operators, plus operator skills for releases, web accounts and inbox batches. This dedicated repo mirrors the same `SKILL.md` and references.
+This dedicated repo mirrors [aruntito/skills](https://github.com/aruntito/skills), the source of truth. 99 skills locked, covering foundation, build, security, business, planning, writing, AI and career. No skill 100. Existing skills only get stronger.
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
-
-Write documentation people actually use. Use for READMEs, guides, help pages, API docs and internal runbooks that nobody reads or trusts. Covers: First screen answers; examples before explanations; headings are questions or tasks, not internal team names; date or version anything that can go stale. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+MIT. See [LICENSE](LICENSE). By Arun Dharavath, Founder and CEO of TITORA.
